@@ -19,10 +19,14 @@ The project demonstrates how software correctness can be approached from two com
 
 ```
 .
-├── logic_proofs.lean          # Propositional logic exercises (T51–T510)
-├── safe_divide.py             # Python implementation with unit tests
-├── safe_divide_proofs.lean    # Formal verification of safe division
-└── README.md
+├── README.md                 # Main documentation covering both tasks
+├── task-1-logic-proofs/
+│   └── Logic.lean            # Propositional logic exercises (T51–T510)
+└── task-2-case-study/
+    ├── python_impl.py        # Python implementation with unit tests
+    ├── LeanImpl.lean         # Formal verification of safe division
+    └── CASE_STUDY.md 
+
 ```
 
 ---
